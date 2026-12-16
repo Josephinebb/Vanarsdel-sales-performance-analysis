@@ -27,4 +27,4 @@ I would recommend that management strengthen its position in high-performing mar
 I would also recommend prioritizing the Convenience and Moderation categories because of their significant contribution to total revenue. Additionally, management should investigate the factors behind fluctuations in sales growth and continuously monitor revenue, product category performance, and geographical trends to support informed business decisions.
 
 
-
+LIMITATIONS 
