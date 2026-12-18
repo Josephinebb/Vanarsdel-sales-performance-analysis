@@ -1,7 +1,7 @@
 # Vanarsdel Ltd. -sales-performance-analysis
 Interactive Power BI dashboard analysing seven years of sales data across seven countries to evaluate revenue performance, product category contributions, geographical trends, and year-over-year growth, providing insights to support strategic business decisions.
 
-THE BUSINESS PROBLEM
+# THE BUSINESS PROBLEM
 VanArsdel, Ltd. had seven years of sales transaction data across seven countries, covering different products, manufacturers, and geographical markets. However, the business needed a better way to interpret this data and understand its sales performance.
 The objective was to transform the raw data into an interactive Power BI dashboard that would help management monitor revenue, evaluate product category performance, compare manufacturers, identify geographical opportunities, and track sales growth over time.
 THE STAKEHOLDERS 
