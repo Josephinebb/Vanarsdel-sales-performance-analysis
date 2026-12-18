@@ -19,10 +19,10 @@ The dashboard was designed to answer key business questions, including:
 - Which geographical markets and product categories present potential growth opportunities?
 
 ## Findings
-The analysis revealed that the USA was the largest revenue-generating market, contributing approximately $670.27 million, followed by Australia at $381.72 million. Canada recorded the lowest revenue at approximately $7.02 million.
-The analysis also showed that the Convenience and Moderation product categories accounted for approximately 89.33% of total revenue, making them the major revenue contributors.
-Additionally, revenue generally increased between 2014 and 2020, although the growth rate fluctuated and declined considerably around 2018–2020 before showing signs of improvement.
-These findings highlighted the company's dependence on certain geographical markets and product categories, as well as the importance of monitoring growth trends.
+- The analysis revealed that the USA was the largest revenue-generating market, contributing approximately $670.27 million, followed by Australia    at $381.72 million. Canada recorded the lowest revenue at approximately $7.02 million.
+- The analysis also showed that the Convenience and Moderation product categories accounted for approximately 89.33% of total revenue, making them   the major revenue contributors.
+- Additionally, revenue generally increased between 2014 and 2020, although the growth rate fluctuated and declined considerably around 2018–2020    before showing signs of improvement.
+- These findings highlighted the company's dependence on certain geographical markets and product categories, as well as the importance of           monitoring growth trends.
 
 ## Recommendations
 I would recommend that management strengthen its position in high-performing markets such as the USA and Australia while investigating growth opportunities in markets with lower revenue contributions.
