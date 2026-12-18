@@ -10,13 +10,13 @@ The primary stakeholder was the Chief Marketing Officer (CMO), who needed insigh
 
 ## The Business Questions
 The dashboard was designed to answer key business questions, including:
-•	Which countries generate the highest revenue?
-•	How has revenue changed over the seven-year period?
-•	Which product categories contribute the most to total revenue?
-•	What percentage of total revenue does each category represent?
-•	How does current-year revenue compare with previous-year sales?
-•	How is VanArsdel performing compared with other manufacturers?
-•	Which geographical markets and product categories present potential growth opportunities?
+- 1.Which countries generate the highest revenue?
+- 2.How has revenue changed over the seven-year period?
+- 3.Which product categories contribute the most to total revenue?
+- 4.What percentage of total revenue does each category represent?
+- 5.How does current-year revenue compare with previous-year sales?
+- 6.How is VanArsdel performing compared with other manufacturers?
+- 7.Which geographical markets and product categories present potential growth opportunities?
 
 ## Findings
 The analysis revealed that the USA was the largest revenue-generating market, contributing approximately $670.27 million, followed by Australia at $381.72 million. Canada recorded the lowest revenue at approximately $7.02 million.
